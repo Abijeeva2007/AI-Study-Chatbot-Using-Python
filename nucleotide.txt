@@ -1,0 +1,10 @@
+A nucleotide is an organic molecule with three components: a phosphate group, a five-carbon sugar, and a nitrogenous base. It is the essential building block of DNA and RNA, which are nucleic acids that store and transmit genetic information. Nucleotides also perform other vital cellular functions, such as carrying energy (like ATP) and acting as signaling molecules.  
+Structure
+Phosphate group: A molecule containing phosphorus. 
+Pentose sugar: A five-carbon sugar that can be ribose or deoxyribose. 
+Nitrogenous base: A nitrogen-containing base that can be a purine (adenine or guanine) or a pyrimidine (cytosine, thymine, or uracil). 
+Function
+Building blocks of nucleic acids: Nucleotides link together to form long chains, creating the backbone of DNA and RNA. 
+Energy currency: Molecules like ATP (adenosine triphosphate) store and release energy to power cellular activities. 
+Cell signaling: Nucleotides can act as signaling molecules, like cyclic AMP (cAMP), which is involved in cell communication. 
+Coenzymes: They act as cofactors for enzymes, assisting in various biochemical reactions. 
